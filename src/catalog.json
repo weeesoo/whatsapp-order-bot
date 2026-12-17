@@ -1,0 +1,147 @@
+{
+  "currency": "EGP",
+  "items": [
+    {
+      "sku": "TEA-250",
+      "name_ar": "شاي العروسة 250 جم",
+      "name_en": "El Arosa tea 250g",
+      "price": 48,
+      "unit": "علبة",
+      "stock": 40,
+      "aliases": [
+        "شاي",
+        "الشاي",
+        "شاى",
+        "عروسه",
+        "العروسة",
+        "tea"
+      ]
+    },
+    {
+      "sku": "OIL-1L",
+      "name_ar": "زيت عافية 1 لتر",
+      "name_en": "Afia oil 1L",
+      "price": 92,
+      "unit": "زجاجة",
+      "stock": 25,
+      "aliases": [
+        "زيت",
+        "الزيت",
+        "عافيه",
+        "عافية",
+        "oil"
+      ]
+    },
+    {
+      "sku": "RICE-1KG",
+      "name_ar": "رز مصري 1 كيلو",
+      "name_en": "Egyptian rice 1kg",
+      "price": 34,
+      "unit": "كيلو",
+      "stock": 60,
+      "aliases": [
+        "رز",
+        "الرز",
+        "ارز",
+        "rice"
+      ]
+    },
+    {
+      "sku": "SUGAR-1KG",
+      "name_ar": "سكر 1 كيلو",
+      "name_en": "Sugar 1kg",
+      "price": 38,
+      "unit": "كيلو",
+      "stock": 50,
+      "aliases": [
+        "سكر",
+        "السكر",
+        "sugar"
+      ]
+    },
+    {
+      "sku": "PASTA-400",
+      "name_ar": "مكرونة ايطالية 400 جم",
+      "name_en": "Italian pasta 400g",
+      "price": 22,
+      "unit": "كيس",
+      "stock": 80,
+      "aliases": [
+        "مكرونه",
+        "مكرونة",
+        "باستا",
+        "pasta"
+      ]
+    },
+    {
+      "sku": "DET-2KG",
+      "name_ar": "مسحوق غسيل 2 كيلو",
+      "name_en": "Washing powder 2kg",
+      "price": 145,
+      "unit": "كيس",
+      "stock": 18,
+      "aliases": [
+        "مسحوق",
+        "منظف",
+        "غسيل",
+        "اريال",
+        "detergent"
+      ]
+    },
+    {
+      "sku": "MILK-1L",
+      "name_ar": "لبن جهينة 1 لتر",
+      "name_en": "Juhayna milk 1L",
+      "price": 45,
+      "unit": "كرتونة",
+      "stock": 30,
+      "aliases": [
+        "لبن",
+        "اللبن",
+        "جهينه",
+        "milk"
+      ]
+    },
+    {
+      "sku": "EGG-30",
+      "name_ar": "طبق بيض 30 بيضة",
+      "name_en": "Eggs tray of 30",
+      "price": 175,
+      "unit": "طبق",
+      "stock": 12,
+      "aliases": [
+        "بيض",
+        "البيض",
+        "طبق بيض",
+        "eggs"
+      ]
+    },
+    {
+      "sku": "WATER-6",
+      "name_ar": "مياه معدنية 6 زجاجات",
+      "name_en": "Mineral water 6 pack",
+      "price": 30,
+      "unit": "باكو",
+      "stock": 45,
+      "aliases": [
+        "مياه",
+        "ميه",
+        "مياه معدنية",
+        "water"
+      ]
+    },
+    {
+      "sku": "TISSUE-6",
+      "name_ar": "مناديل ورقية 6 علب",
+      "name_en": "Facial tissues 6 packs",
+      "price": 65,
+      "unit": "باكو",
+      "stock": 22,
+      "aliases": [
+        "مناديل",
+        "كلينكس",
+        "tissue"
+      ]
+    }
+  ]
+}
